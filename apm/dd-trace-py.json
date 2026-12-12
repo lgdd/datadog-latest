@@ -1,1 +1,44 @@
-{"message":"API rate limit exceeded for 3.42.157.50. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)","documentation_url":"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting"}
+{
+  "url": "https://api.github.com/repos/DataDog/dd-trace-py/releases/476906957",
+  "assets_url": "https://api.github.com/repos/DataDog/dd-trace-py/releases/476906957/assets",
+  "upload_url": "https://uploads.github.com/repos/DataDog/dd-trace-py/releases/476906957/assets{?name,label}",
+  "html_url": "https://github.com/DataDog/dd-trace-py/releases/tag/v4.17.3",
+  "id": 476906957,
+  "author": {
+    "login": "brettlangdon",
+    "id": 1320353,
+    "node_id": "MDQ6VXNlcjEzMjAzNTM=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1320353?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/brettlangdon",
+    "html_url": "https://github.com/brettlangdon",
+    "followers_url": "https://api.github.com/users/brettlangdon/followers",
+    "following_url": "https://api.github.com/users/brettlangdon/following{/other_user}",
+    "gists_url": "https://api.github.com/users/brettlangdon/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/brettlangdon/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/brettlangdon/subscriptions",
+    "organizations_url": "https://api.github.com/users/brettlangdon/orgs",
+    "repos_url": "https://api.github.com/users/brettlangdon/repos",
+    "events_url": "https://api.github.com/users/brettlangdon/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/brettlangdon/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "node_id": "RE_kwDOA6uE5s4cbQXN",
+  "tag_name": "v4.17.3",
+  "target_commitish": "4.17",
+  "name": "4.17.3",
+  "draft": false,
+  "immutable": false,
+  "prerelease": false,
+  "created_at": "2026-12-10T15:11:23Z",
+  "updated_at": "2026-12-10T15:41:26Z",
+  "published_at": "2026-12-10T15:41:26Z",
+  "assets": [
+
+  ],
+  "tarball_url": "https://api.github.com/repos/DataDog/dd-trace-py/tarball/v4.17.3",
+  "zipball_url": "https://api.github.com/repos/DataDog/dd-trace-py/zipball/v4.17.3",
+  "body": "### Bug Fixes\r\n\r\n- AAP: Fixes an issue where custom In-App WAF rules and blocking settings received through remote configuration are sometimes not applied when the application starts, leaving the service on the default ruleset until the configuration changes or the process restarts.\r\n\r\n<!-- -->\r\n\r\n- celery: Fixes an issue where the embedded beat process (started with `--beat`) could fail with `Bad file descriptor` errors on its database or other connections after running for a while.\r\n\r\n<!-- -->\r\n\r\n- tracing: Fixes an issue where a forked process, such as a gunicorn worker, could hang at startup when the application finished a span while configuring logging, for example from a logging handler that makes a traced call.\r\n\r\n<!-- -->\r\n\r\n- dynamic instrumentation: Fixes an issue where Dynamic Instrumentation could fail to start with an import deadlock or a \"partially initialized module\" import error, most often on Python 3.14, when Code Origin for Spans or Exception Replay was enabled at the same time.\r\n\r\n<!-- -->\r\n\r\n- profiling: Fixes a segmentation fault on Python 3.12 and later when the lock profiler is enabled and an object's destructor acquires a lock as a function called from a C extension returns, as seen with `grpc.aio` on `uvloop`.\r\n\r\n<!-- -->\r\n\r\n- internal: Fixes an issue where a background thread, such as the profiler's scheduler, could keep running after it was stopped shortly after a fork.\r\n\r\n<!-- -->\r\n\r\n- profiling: Fixes a segmentation fault on Python 3.12+ that could occur when the profiler is stopped while a C function call is being recorded for native frame attribution.\r\n\r\n<!-- -->\r\n\r\n- App and API Protection: Enforces a default 250 ms cumulative timeout per request across Exploit Prevention checks, skipping further checks in that request once exhausted to reduce the risk of worker timeouts.\r\n\r\n<!-- -->\r\n\r\n- Code Security (IAST): Improves the performance of sensitive data redaction when a vulnerability is reported.\r\n\r\n<!-- -->\r\n\r\n- LLM Observability: Fixes an issue where a Bedrock `ConverseStream` tool call whose `toolUse` input was already a dict raised a `TypeError` from the traced stream, so the application's request failed. The parsed input is now recorded as the tool call arguments.\r\n\r\n<!-- -->\r\n\r\n- profiling: Fixes an issue where memory profiles showed `<1 frame omitted>` for every stack deeper than `DD_PROFILING_MAX_FRAMES`. They now show the number of omitted frames, counted up to 1024 frames deep."
+}
