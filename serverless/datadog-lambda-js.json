@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8520425,
       "digest": "sha256:9dfb55f84d456b4616ff3c88c2c3b0e782004102f58fb513f02585ffe38021aa",
-      "download_count": 1,
+      "download_count": 49,
       "created_at": "2026-12-15T17:07:11Z",
       "updated_at": "2026-12-15T17:07:12Z",
       "browser_download_url": "https://github.com/DataDog/datadog-lambda-js/releases/download/v12.145.0/datadog_lambda_node18.12.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8519159,
       "digest": "sha256:6355259a0027ca34e4b8529f925f5b8e0982f6c8b450a2c2346bbb0b425e0b7e",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-15T17:07:15Z",
       "updated_at": "2026-12-15T17:07:16Z",
       "browser_download_url": "https://github.com/DataDog/datadog-lambda-js/releases/download/v12.145.0/datadog_lambda_node26.1.zip"
