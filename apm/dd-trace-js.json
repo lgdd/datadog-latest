@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/DataDog/dd-trace-js/releases/484823988",
-  "assets_url": "https://api.github.com/repos/DataDog/dd-trace-js/releases/484823988/assets",
-  "upload_url": "https://uploads.github.com/repos/DataDog/dd-trace-js/releases/484823988/assets{?name,label}",
-  "html_url": "https://github.com/DataDog/dd-trace-js/releases/tag/v6.30.0",
-  "id": 484823988,
+  "url": "https://api.github.com/repos/DataDog/dd-trace-js/releases/486594402",
+  "assets_url": "https://api.github.com/repos/DataDog/dd-trace-js/releases/486594402/assets",
+  "upload_url": "https://uploads.github.com/repos/DataDog/dd-trace-js/releases/486594402/assets{?name,label}",
+  "html_url": "https://github.com/DataDog/dd-trace-js/releases/tag/v6.31.0",
+  "id": 486594402,
   "author": {
     "login": "dd-octo-sts[bot]",
     "id": 200755185,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBwapYs4c5dO0",
-  "tag_name": "v6.30.0",
+  "node_id": "RE_kwDOBwapYs4dANdi",
+  "tag_name": "v6.31.0",
   "target_commitish": "v6.x",
-  "name": "6.30.0",
+  "name": "6.31.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-16T11:54:21Z",
-  "updated_at": "2026-12-16T13:13:02Z",
-  "published_at": "2026-12-16T13:13:02Z",
+  "created_at": "2026-12-17T14:07:29Z",
+  "updated_at": "2026-12-17T15:29:04Z",
+  "published_at": "2026-12-17T15:29:04Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/DataDog/dd-trace-js/tarball/v6.30.0",
-  "zipball_url": "https://api.github.com/repos/DataDog/dd-trace-js/zipball/v6.30.0",
-  "body": "### Features\n- **AI Guard:** Publish the tools that MCP SDK clients list, with their transport [#11534](https://github.com/DataDog/dd-trace-js/pull/11534)\n- **aws-lambda:** Port DSM consume checkpoints [#11770](https://github.com/DataDog/dd-trace-js/pull/11770)\n- **confluentinc-kafka-javascript, kafkajs:** Report the Kafka cluster id and consumer bootstrap servers [#11176](https://github.com/DataDog/dd-trace-js/pull/11176)\n- **Debugger:** Cap the events of a log probe with a precise budget [#11704](https://github.com/DataDog/dd-trace-js/pull/11704)\n- **General:** Report per-dependency metadata in dependency telemetry [#11464](https://github.com/DataDog/dd-trace-js/pull/11464)\n- **LLM Observability:** Let span processors keep or redact MCP intent [#11746](https://github.com/DataDog/dd-trace-js/pull/11746)\n\n### Fixes\n- **Debugger:** Stop probes binding in the wrong file when source maps set sourceRoot [#11738](https://github.com/DataDog/dd-trace-js/pull/11738)\n- **esbuild:** Bundle a single copy of packages with a hooked file [#11295](https://github.com/DataDog/dd-trace-js/pull/11295)\n- **esbuild:** Use import conditions for dynamic imports [#11774](https://github.com/DataDog/dd-trace-js/pull/11774)\n- **Profiling:** Report a failed profiler start and drop outdated profiler state retries [#11716](https://github.com/DataDog/dd-trace-js/pull/11716)\n- **Test Optimization:** Reconcile test attempts and skip decisions with spec results [#11793](https://github.com/DataDog/dd-trace-js/pull/11793)\n- **Test Optimization:** Report zero duration for tests that never ran [#11791](https://github.com/DataDog/dd-trace-js/pull/11791)\n- **Test Optimization:** Skip later root afterEach hooks when skipping in beforeEach [#11788](https://github.com/DataDog/dd-trace-js/pull/11788)\n\n### Performance\n- **Test Optimization:** Compact per-test coverage before sending it to Node [#11776](https://github.com/DataDog/dd-trace-js/pull/11776)\n- **Test Optimization:** Reduce per-suite Istanbul coverage work [#11785](https://github.com/DataDog/dd-trace-js/pull/11785)\n- **Test Optimization:** Reduce Test Impact Analysis selection and coverage work [#11786](https://github.com/DataDog/dd-trace-js/pull/11786)\n\n### Internal (CI, Testing, Benchmarking)\n- **benchmarks:** Bump benchmarking-platform-tools to d2971e39 [#11792](https://github.com/DataDog/dd-trace-js/pull/11792)\n- **benchmarks:** Bump benchmarking-platform-tools to db406b3c [#11768](https://github.com/DataDog/dd-trace-js/pull/11768)\n- **General:** Batch version bumps [SIGN-84 SIGN-90 SIGN-91] (anthropic, openai, genai, langchain, Node 26.14) [#11580](https://github.com/DataDog/dd-trace-js/pull/11580)\n- **General:** Namespace resource metadata [#11721](https://github.com/DataDog/dd-trace-js/pull/11721)\n- **General:** Reuse start config in profiler retry tests [#11787](https://github.com/DataDog/dd-trace-js/pull/11787)\n- **graphql:** Temporarily cap affected graphql-jit minor lines [#11772](https://github.com/DataDog/dd-trace-js/pull/11772)\n- **Profiling:** Stop vendoring pprof-format [#11789](https://github.com/DataDog/dd-trace-js/pull/11789)\n\n### Contributors\n\n[<img src=\"https://github.com/aquamatthias.png?size=48\" width=\"24\" height=\"24\" alt=\"@aquamatthias\" title=\"@aquamatthias\" />](https://github.com/aquamatthias) [<img src=\"https://github.com/avara1986.png?size=48\" width=\"24\" height=\"24\" alt=\"@avara1986\" title=\"@avara1986\" />](https://github.com/avara1986) [<img src=\"https://github.com/bm1549.png?size=48\" width=\"24\" height=\"24\" alt=\"@bm1549\" title=\"@bm1549\" />](https://github.com/bm1549) [<img src=\"https://github.com/BridgeAR.png?size=48\" width=\"24\" height=\"24\" alt=\"@BridgeAR\" title=\"@BridgeAR\" />](https://github.com/BridgeAR) [<img src=\"https://github.com/CarlesDD.png?size=48\" width=\"24\" height=\"24\" alt=\"@CarlesDD\" title=\"@CarlesDD\" />](https://github.com/CarlesDD) [<img src=\"https://github.com/datadog-bits.png?size=48\" width=\"24\" height=\"24\" alt=\"@datadog-bits\" title=\"@datadog-bits\" />](https://github.com/datadog-bits) [<img src=\"https://github.com/joeyzhao2018.png?size=48\" width=\"24\" height=\"24\" alt=\"@joeyzhao2018\" title=\"@joeyzhao2018\" />](https://github.com/joeyzhao2018) [<img src=\"https://github.com/juan-fernandez.png?size=48\" width=\"24\" height=\"24\" alt=\"@juan-fernandez\" title=\"@juan-fernandez\" />](https://github.com/juan-fernandez) [<img src=\"https://github.com/mz1119.png?size=48\" width=\"24\" height=\"24\" alt=\"@mz1119\" title=\"@mz1119\" />](https://github.com/mz1119) [<img src=\"https://github.com/pabloerhard.png?size=48\" width=\"24\" height=\"24\" alt=\"@pabloerhard\" title=\"@pabloerhard\" />](https://github.com/pabloerhard) [<img src=\"https://github.com/szegedi.png?size=48\" width=\"24\" height=\"24\" alt=\"@szegedi\" title=\"@szegedi\" />](https://github.com/szegedi) [<img src=\"https://github.com/watson.png?size=48\" width=\"24\" height=\"24\" alt=\"@watson\" title=\"@watson\" />](https://github.com/watson) [<img src=\"https://github.com/wconti27.png?size=48\" width=\"24\" height=\"24\" alt=\"@wconti27\" title=\"@wconti27\" />](https://github.com/wconti27)"
+  "tarball_url": "https://api.github.com/repos/DataDog/dd-trace-js/tarball/v6.31.0",
+  "zipball_url": "https://api.github.com/repos/DataDog/dd-trace-js/zipball/v6.31.0",
+  "body": "### Features\n- **mcp:** Capture client and transport sessions with enrichment off [#11790](https://github.com/DataDog/dd-trace-js/pull/11790)\n- **orchestrion:** Add Runtime SCA entry-point rewriting [#11465](https://github.com/DataDog/dd-trace-js/pull/11465)\n- **Profiling:** Support DD_PROFILING_ENABLED=ready [#11766](https://github.com/DataDog/dd-trace-js/pull/11766)\n\n### Fixes\n- **General:** Rewrite ESM dependencies loaded through require() [#11684](https://github.com/DataDog/dd-trace-js/pull/11684)\n- **Test Optimization:** Prevent negative span durations in test-cycle payloads [#11816](https://github.com/DataDog/dd-trace-js/pull/11816)\n\n### Internal (CI, Testing, Benchmarking)\n- **benchmarks:** Bump benchmarking-platform-tools to dd07dc38 [#11815](https://github.com/DataDog/dd-trace-js/pull/11815)\n- **General:** Namespace tracer runtime controls [#11722](https://github.com/DataDog/dd-trace-js/pull/11722)\n\n### Contributors\n\n[<img src=\"https://github.com/BridgeAR.png?size=48\" width=\"24\" height=\"24\" alt=\"@BridgeAR\" title=\"@BridgeAR\" />](https://github.com/BridgeAR) [<img src=\"https://github.com/CarlesDD.png?size=48\" width=\"24\" height=\"24\" alt=\"@CarlesDD\" title=\"@CarlesDD\" />](https://github.com/CarlesDD) [<img src=\"https://github.com/juan-fernandez.png?size=48\" width=\"24\" height=\"24\" alt=\"@juan-fernandez\" title=\"@juan-fernandez\" />](https://github.com/juan-fernandez) [<img src=\"https://github.com/mz1119.png?size=48\" width=\"24\" height=\"24\" alt=\"@mz1119\" title=\"@mz1119\" />](https://github.com/mz1119) [<img src=\"https://github.com/pabloerhard.png?size=48\" width=\"24\" height=\"24\" alt=\"@pabloerhard\" title=\"@pabloerhard\" />](https://github.com/pabloerhard) [<img src=\"https://github.com/szegedi.png?size=48\" width=\"24\" height=\"24\" alt=\"@szegedi\" title=\"@szegedi\" />](https://github.com/szegedi)"
 }
