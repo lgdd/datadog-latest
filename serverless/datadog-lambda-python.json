@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10550137,
       "digest": "sha256:07957db6e91793bd616943df85675cefa07f03e1e3c2727fa5f36b5004dab100",
-      "download_count": 34,
+      "download_count": 170,
       "created_at": "2026-12-21T17:50:22Z",
       "updated_at": "2026-12-21T17:50:25Z",
       "browser_download_url": "https://github.com/DataDog/datadog-lambda-python/releases/download/v8.132.0/datadog_lambda_py-amd64-3.13.zip"
