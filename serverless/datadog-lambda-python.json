@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10527527,
       "digest": "sha256:8a0b94fbabc1bfdd3e1833ce85cf476f4f4da66bc08e93c0941913516b69454e",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-21T17:50:17Z",
       "updated_at": "2026-12-21T17:50:20Z",
       "browser_download_url": "https://github.com/DataDog/datadog-lambda-python/releases/download/v8.132.0/datadog_lambda_py-amd64-3.11.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10502320,
       "digest": "sha256:57dbedb67c1df8e5012932250ff33589ed8c16e2eadfeb6bef7c3af5cbe9ad7b",
-      "download_count": 3,
+      "download_count": 8,
       "created_at": "2026-12-21T17:50:20Z",
       "updated_at": "2026-12-21T17:50:22Z",
       "browser_download_url": "https://github.com/DataDog/datadog-lambda-python/releases/download/v8.132.0/datadog_lambda_py-amd64-3.12.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10550137,
       "digest": "sha256:07957db6e91793bd616943df85675cefa07f03e1e3c2727fa5f36b5004dab100",
-      "download_count": 269,
+      "download_count": 352,
       "created_at": "2026-12-21T17:50:22Z",
       "updated_at": "2026-12-21T17:50:25Z",
       "browser_download_url": "https://github.com/DataDog/datadog-lambda-python/releases/download/v8.132.0/datadog_lambda_py-amd64-3.13.zip"
