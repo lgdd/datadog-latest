@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1897204934,
       "digest": "sha256:0784029c1cbbaa8798c4084165636144c88238af612a1e00ef8653dace27c279",
-      "download_count": 60,
+      "download_count": 66,
       "created_at": "2026-12-22T17:24:17Z",
       "updated_at": "2026-12-22T17:26:36Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/datadog-php-tracer_2.1.3_amd64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1852306650,
       "digest": "sha256:3ef65f481f198e7ee9f6f7f305d1305aa51d619a7e90c653703c2bf483582c6b",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-22T17:26:39Z",
       "updated_at": "2026-12-22T17:28:56Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/datadog-php-tracer_2.1.3_arm64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 101673,
       "digest": "sha256:5851966cbb53a4e60a14d8f9c1246b900ebb8ccef885103f851086cea1ce752a",
-      "download_count": 36957,
+      "download_count": 43902,
       "created_at": "2026-12-22T17:29:30Z",
       "updated_at": "2026-12-22T17:29:31Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/datadog-setup.php"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 144089,
       "digest": "sha256:f5639835136a3f08afb430c3c22631873bccfc1b06f4c49db68dca3283d1d229",
-      "download_count": 140,
+      "download_count": 164,
       "created_at": "2026-12-22T17:29:31Z",
       "updated_at": "2026-12-22T17:29:32Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/datadog-tracer.stubs.php"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 32693357,
       "digest": "sha256:36e36bd3f52f2b7a2ed4426baed80f16f1f277c5c92275845c97fe0e04ca0f39",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:29:32Z",
       "updated_at": "2026-12-22T17:29:35Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20151012-debug.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 31248126,
       "digest": "sha256:91c0a36f8cdbea64c994146c4693e112ce925f09180f117d83f738333f4f9410",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:29:36Z",
       "updated_at": "2026-12-22T17:29:38Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20151012-zts.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 31213298,
       "digest": "sha256:ba486b10efa287a44f3a8e90eff746b62655c11d4181d74de77144fb747ae212",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:29:38Z",
       "updated_at": "2026-12-22T17:29:42Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20151012.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 35066407,
       "digest": "sha256:3a0088fb3d666371d4bf77c2cbe4a185a91a068807a73ea679b45eaa21280c8c",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:29:47Z",
       "updated_at": "2026-12-22T17:29:49Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20160303-zts.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 35034483,
       "digest": "sha256:a846a416c99b1ad24e3a4ff9f37efc5ec0a0173ff051ffa3ea0b22d96154513b",
-      "download_count": 166,
+      "download_count": 208,
       "created_at": "2026-12-22T17:29:50Z",
       "updated_at": "2026-12-22T17:29:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20160303.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 35067445,
       "digest": "sha256:581d40d5aea85755e7ac4544060722f59129bd10763f5c1cc4cad36f3ef34b63",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:29:56Z",
       "updated_at": "2026-12-22T17:30:02Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20170718-zts.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 35029459,
       "digest": "sha256:85487179fea72b47f03a3225aea2e81fa1d931d819d1ef477d462a3ea992bf35",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:30:03Z",
       "updated_at": "2026-12-22T17:30:05Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20170718.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 35066935,
       "digest": "sha256:26d6809ee50ab3dd8a62b4b6633896b680981a8229af8db6ad13407a59891385",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:30:10Z",
       "updated_at": "2026-12-22T17:30:12Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20180731-zts.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 35021023,
       "digest": "sha256:473730aa66c86a7c8c3953ad6648b7bb14c0cef312e1351cabc8310d6d9a00e8",
-      "download_count": 143,
+      "download_count": 167,
       "created_at": "2026-12-22T17:30:13Z",
       "updated_at": "2026-12-22T17:30:15Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20180731.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 35065908,
       "digest": "sha256:444bee618df9f52a4f56f7fa0b9301a27fb18049ce3bf9f142307f3cac7d6112",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:30:21Z",
       "updated_at": "2026-12-22T17:30:24Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20190902-zts.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 35021422,
       "digest": "sha256:73ae4a94f8403ffa8650f10710368ff4f1c1f6af727cb81a1575b4c7485fc944",
-      "download_count": 262,
+      "download_count": 309,
       "created_at": "2026-12-22T17:30:24Z",
       "updated_at": "2026-12-22T17:30:35Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20190902.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 35115925,
       "digest": "sha256:ad1256419a0b1276e531bef111b4abdb7e6e64d4d8ba771367a15fab99e27cd4",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:31:06Z",
       "updated_at": "2026-12-22T17:31:12Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20200930-zts.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 35070236,
       "digest": "sha256:41da4fb528a483ca55d9cac19aa8318c1e9fd31f6d5b3745a99604a1586c9a80",
-      "download_count": 143,
+      "download_count": 170,
       "created_at": "2026-12-22T17:31:13Z",
       "updated_at": "2026-12-22T17:31:21Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20200930.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 35128840,
       "digest": "sha256:aac46444b213a42f8a122590b168caa4d9603aaf381e5d6ee4ad724eeed8628b",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:31:28Z",
       "updated_at": "2026-12-22T17:31:30Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20210902-zts.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 35085930,
       "digest": "sha256:c4b875191650834385cde11751c91523ba18186e27037c9c5cead88e0050f620",
-      "download_count": 146,
+      "download_count": 170,
       "created_at": "2026-12-22T17:31:30Z",
       "updated_at": "2026-12-22T17:31:33Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20210902.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 35122116,
       "digest": "sha256:79c8239ce16eabe775cf8b7271257119d11130ca500c4715270127c6d40448d5",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:31:57Z",
       "updated_at": "2026-12-22T17:31:59Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20220829-zts.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 35080865,
       "digest": "sha256:4b6b3593d8b036d6bb3c78f8837a30eac404225866acab84f388d6731fd68a11",
-      "download_count": 188,
+      "download_count": 232,
       "created_at": "2026-12-22T17:32:00Z",
       "updated_at": "2026-12-22T17:32:02Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20220829.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 35119816,
       "digest": "sha256:7dd7873fff6a7ac2b8f33235654cefb0bb9715c691f99d1421bfed3152c7b11a",
-      "download_count": 200,
+      "download_count": 227,
       "created_at": "2026-12-22T17:32:08Z",
       "updated_at": "2026-12-22T17:32:11Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20230831-zts.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 35076305,
       "digest": "sha256:3db0f915c2802cfd4c860fc76f40cb0b1e8b661543218a4a86faff90fb209991",
-      "download_count": 1101,
+      "download_count": 1302,
       "created_at": "2026-12-22T17:32:12Z",
       "updated_at": "2026-12-22T17:32:25Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20230831.tar.gz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 35181971,
       "digest": "sha256:5f0ff7d46f3444fffe7eadb6c3c6feee64f7f8d4f591f83091d90a27e3397976",
-      "download_count": 213,
+      "download_count": 241,
       "created_at": "2026-12-22T17:32:31Z",
       "updated_at": "2026-12-22T17:32:40Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20240924-zts.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 35138207,
       "digest": "sha256:d074e1973e09916c7514c2db8bc7115394bb2f83636071747b521fe24b125a09",
-      "download_count": 466,
+      "download_count": 598,
       "created_at": "2026-12-22T17:32:41Z",
       "updated_at": "2026-12-22T17:32:43Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20240924.tar.gz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 35167951,
       "digest": "sha256:86227ef0dc8ff7b7eda7076818c2686f65b3f18dcf9ceb5851e89612d494f86f",
-      "download_count": 242,
+      "download_count": 271,
       "created_at": "2026-12-22T17:32:49Z",
       "updated_at": "2026-12-22T17:32:51Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20250925-zts.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 35130928,
       "digest": "sha256:8f9964b271d9a9faf1eaa390dd1727bcbc7447b065b2688fbd11c1cca2173613",
-      "download_count": 818,
+      "download_count": 988,
       "created_at": "2026-12-22T17:32:52Z",
       "updated_at": "2026-12-22T17:32:54Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20250925.tar.gz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 35188253,
       "digest": "sha256:321a7180bead15a64d7a0646e0d57fce65ec300b60ad42e4638aa3e9121f8d11",
-      "download_count": 193,
+      "download_count": 223,
       "created_at": "2026-12-22T17:32:59Z",
       "updated_at": "2026-12-22T17:33:01Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20261112-zts.tar.gz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 35151629,
       "digest": "sha256:2e74d3eb39a33aa6ca19d78203e99119760ae70404a8688b8b99927914f001ec",
-      "download_count": 140,
+      "download_count": 164,
       "created_at": "2026-12-22T17:33:02Z",
       "updated_at": "2026-12-22T17:33:33Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu-20261112.tar.gz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 1854394014,
       "digest": "sha256:4145fd3bdcea58a564932374900295bb0e596238233c7a53220b3fe5dd0c9cd5",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-22T17:33:35Z",
       "updated_at": "2026-12-22T17:35:07Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-gnu.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 30355089,
       "digest": "sha256:89c0b8135832e78cb84f632d7c2630d37e0a373c9aa7d78f6f59eea833b54471",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:09Z",
       "updated_at": "2026-12-22T17:35:22Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20151012-zts.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 30312560,
       "digest": "sha256:515585ae367378c1319c1e5e1b64559382fe3abdcb332557cc187bc5d8f41aa2",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:23Z",
       "updated_at": "2026-12-22T17:35:25Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20151012.tar.gz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 34954249,
       "digest": "sha256:ea4b593d5798db1d5991d53e755cfee8f49587b8cbb21d460911e8772567ce9d",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:25Z",
       "updated_at": "2026-12-22T17:35:27Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20160303-zts.tar.gz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 34899691,
       "digest": "sha256:1e6081f2dc57cfbd748c4ddec2f495496dbb7c3162a3a11e9f1d7fe465e12f4d",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:28Z",
       "updated_at": "2026-12-22T17:35:30Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20160303.tar.gz"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 34940086,
       "digest": "sha256:bc06bc3d3b00d2f391c1a9603814143b7a3069fb5217cf2854e4ef055430471f",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:30Z",
       "updated_at": "2026-12-22T17:35:33Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20170718-zts.tar.gz"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 34893843,
       "digest": "sha256:abbf3c045a9324c9cc6b904bcb0f97102f5c430b70e746a251707cc2b94be30e",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:33Z",
       "updated_at": "2026-12-22T17:35:36Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20170718.tar.gz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 34942225,
       "digest": "sha256:1b9b8ea0969695da7a9c50591ce684507e85f099a31e7c0f4b84b99642cce95e",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:37Z",
       "updated_at": "2026-12-22T17:35:39Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20180731-zts.tar.gz"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 34895776,
       "digest": "sha256:7e3dacd22171bb8ea07c9e6b66104a94c565f6c5cdae4a72d930e435a79151fc",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:39Z",
       "updated_at": "2026-12-22T17:35:41Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20180731.tar.gz"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 34941873,
       "digest": "sha256:4cef860cc1bf84b0c75e5fe584d707962955aca665972d45e8743d35a999c2dd",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:41Z",
       "updated_at": "2026-12-22T17:35:43Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20190902-zts.tar.gz"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 34898333,
       "digest": "sha256:32e4033828074d70d35cd3149293dde861a72106b9b8e20a52eeb7befee5f0df",
-      "download_count": 253,
+      "download_count": 433,
       "created_at": "2026-12-22T17:35:44Z",
       "updated_at": "2026-12-22T17:35:47Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20190902.tar.gz"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 34985584,
       "digest": "sha256:e4c961afb06e62ae21d6d5368069528c2326b258242585934068a8b6a6d39b34",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:47Z",
       "updated_at": "2026-12-22T17:35:49Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20200930-zts.tar.gz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 34938811,
       "digest": "sha256:317243aed85a8a140601272b8d8df841775e4b56b5c397125a10c00a76982462",
-      "download_count": 144,
+      "download_count": 169,
       "created_at": "2026-12-22T17:35:49Z",
       "updated_at": "2026-12-22T17:35:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20200930.tar.gz"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 34998317,
       "digest": "sha256:4161eee981dad697ae8edecff0d5929dae3650e3fa8d0d134c824c0a008dea76",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:52Z",
       "updated_at": "2026-12-22T17:35:54Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20210902-zts.tar.gz"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 34949698,
       "digest": "sha256:e33e417ca44d8ae270519760c8b15a2c5e1033d629acd9dd3f1440841b4bb75c",
-      "download_count": 153,
+      "download_count": 177,
       "created_at": "2026-12-22T17:35:55Z",
       "updated_at": "2026-12-22T17:35:57Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20210902.tar.gz"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 34990073,
       "digest": "sha256:bda1ade589ea45e1ef0f2f1e242715ffda14466564a49171e6df33c520fe28f6",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:35:58Z",
       "updated_at": "2026-12-22T17:36:00Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20220829-zts.tar.gz"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 34944296,
       "digest": "sha256:8333b8f375a602308df422265355eab7a999792389cb53c90de761ba19dfb83a",
-      "download_count": 233,
+      "download_count": 263,
       "created_at": "2026-12-22T17:36:00Z",
       "updated_at": "2026-12-22T17:36:02Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20220829.tar.gz"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 34986275,
       "digest": "sha256:07404921cc3a8da24f856528b29df6cadbda58255c4a48b84da5c518564b3a0b",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:36:03Z",
       "updated_at": "2026-12-22T17:36:05Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20230831-zts.tar.gz"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 34940658,
       "digest": "sha256:c49adf1c90186dfaac7286bfcb3aac8c4353f9912d2d97da98a572f3e63de60e",
-      "download_count": 421,
+      "download_count": 521,
       "created_at": "2026-12-22T17:36:06Z",
       "updated_at": "2026-12-22T17:36:08Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20230831.tar.gz"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 35050377,
       "digest": "sha256:d2c8e826b10e0c8576337125e0c8725afecd22709de204e4149d036d2d6702a6",
-      "download_count": 139,
+      "download_count": 163,
       "created_at": "2026-12-22T17:36:09Z",
       "updated_at": "2026-12-22T17:36:11Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20240924-zts.tar.gz"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 35007482,
       "digest": "sha256:4f7d794f9de7948887f10cb6c6012a52d9b8ef3f7bf5975e071408fc6e85f742",
-      "download_count": 332,
+      "download_count": 378,
       "created_at": "2026-12-22T17:36:12Z",
       "updated_at": "2026-12-22T17:36:14Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20240924.tar.gz"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 35039774,
       "digest": "sha256:edc8f092e3af62af672f651cef1d960650daa86b197b071e206e21374261cfae",
-      "download_count": 184,
+      "download_count": 210,
       "created_at": "2026-12-22T17:36:14Z",
       "updated_at": "2026-12-22T17:36:17Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20250925-zts.tar.gz"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 35000864,
       "digest": "sha256:5d123f8e0c0a11e49dac8f251e47c9845e01aab16e2e1e8320656cb43174b642",
-      "download_count": 466,
+      "download_count": 536,
       "created_at": "2026-12-22T17:36:17Z",
       "updated_at": "2026-12-22T17:36:20Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20250925.tar.gz"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 35048546,
       "digest": "sha256:399ceecc7128e4a0fb343dfce0fc21e7722b1b891cf6d48dba93a6179b165338",
-      "download_count": 164,
+      "download_count": 190,
       "created_at": "2026-12-22T17:36:21Z",
       "updated_at": "2026-12-22T17:36:23Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20261112-zts.tar.gz"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 35013750,
       "digest": "sha256:64c640ef04134bb3397f75de0ebd9522578bfc34d09d59a94c7bb1368cd22c9e",
-      "download_count": 216,
+      "download_count": 240,
       "created_at": "2026-12-22T17:36:24Z",
       "updated_at": "2026-12-22T17:36:26Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl-20261112.tar.gz"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 822438493,
       "digest": "sha256:32385cd837e1d4f6c5302a4ed6a021fdfff62ad131cc9c0fbc63f8b20f55cbf0",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-22T17:36:27Z",
       "updated_at": "2026-12-22T17:37:00Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-aarch64-linux-musl.tar.gz"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 33297962,
       "digest": "sha256:2a6d9e7f3c0d8ca484f57c50e22b30c2640a9f2d532cdd8ead6599146d1deea3",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:37:01Z",
       "updated_at": "2026-12-22T17:37:03Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20151012-debug.tar.gz"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 31790676,
       "digest": "sha256:4d83f1ea10819a34df4671f100fc65e4db0d745dc357b8ce76ce0291e5f2a5bb",
-      "download_count": 231,
+      "download_count": 273,
       "created_at": "2026-12-22T17:37:04Z",
       "updated_at": "2026-12-22T17:37:06Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20151012-zts.tar.gz"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 31756688,
       "digest": "sha256:38a1bea2ff272d10d9737356c7e675ef5c386e5ce82c994783cac9de5005745b",
-      "download_count": 328,
+      "download_count": 389,
       "created_at": "2026-12-22T17:37:06Z",
       "updated_at": "2026-12-22T17:37:08Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20151012.tar.gz"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 35689353,
       "digest": "sha256:f8722fdff8ca0fc91c10fe8d934ecc1d0baf124af2b57cd368b3836e7f99d2b0",
-      "download_count": 231,
+      "download_count": 273,
       "created_at": "2026-12-22T17:37:56Z",
       "updated_at": "2026-12-22T17:37:58Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20160303-zts.tar.gz"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 35647132,
       "digest": "sha256:ebd01e9c857a98b074115c715e57b14a9d0518255dc64603c00939eb1740b0d7",
-      "download_count": 334,
+      "download_count": 402,
       "created_at": "2026-12-22T17:37:58Z",
       "updated_at": "2026-12-22T17:38:01Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20160303.tar.gz"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 35678168,
       "digest": "sha256:ea7bdb7604025e6532ea6928e176af911f20001c98b91125b8d15ec4b485d1bf",
-      "download_count": 231,
+      "download_count": 273,
       "created_at": "2026-12-22T17:38:07Z",
       "updated_at": "2026-12-22T17:38:09Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20170718-zts.tar.gz"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 35643981,
       "digest": "sha256:2cdf9e8e3813ac7604e53ed4d7be514f7638183b3bffa683a7d8b7029f93f215",
-      "download_count": 322,
+      "download_count": 384,
       "created_at": "2026-12-22T17:38:10Z",
       "updated_at": "2026-12-22T17:38:13Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20170718.tar.gz"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 35678982,
       "digest": "sha256:d0ed97cda6cc969574dbdc1ecd116c6e2e84da8fd54397037ec6a5bff0b041e1",
-      "download_count": 231,
+      "download_count": 273,
       "created_at": "2026-12-22T17:38:19Z",
       "updated_at": "2026-12-22T17:38:21Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20180731-zts.tar.gz"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 35646519,
       "digest": "sha256:73801022ad5d186f02e47199e688b2db4978e93a2765c35bb89b7f0c8fdd6020",
-      "download_count": 375,
+      "download_count": 443,
       "created_at": "2026-12-22T17:38:22Z",
       "updated_at": "2026-12-22T17:38:24Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20180731.tar.gz"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 35683805,
       "digest": "sha256:f79a63e09c336a26cb13033cf9282cda3b7295afc58ddb38f36e651b1b0196ce",
-      "download_count": 232,
+      "download_count": 274,
       "created_at": "2026-12-22T17:38:29Z",
       "updated_at": "2026-12-22T17:38:31Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20190902-zts.tar.gz"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 35647426,
       "digest": "sha256:2e611af9bed7cd646438f5b7908539726993a32399b85e53a6cdf5a06d76b995",
-      "download_count": 1283,
+      "download_count": 1708,
       "created_at": "2026-12-22T17:38:31Z",
       "updated_at": "2026-12-22T17:38:53Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20190902.tar.gz"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 35727001,
       "digest": "sha256:9a2d922ed8ecc6f3e339373f5de52b690b048b085407bb98559a80b7168c47ba",
-      "download_count": 230,
+      "download_count": 272,
       "created_at": "2026-12-22T17:38:59Z",
       "updated_at": "2026-12-22T17:39:01Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20200930-zts.tar.gz"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 35685748,
       "digest": "sha256:af1c695d47bbfc3190a6cc2ca51b0863a82d425e3f888201cad921f23071a9f3",
-      "download_count": 414,
+      "download_count": 497,
       "created_at": "2026-12-22T17:39:01Z",
       "updated_at": "2026-12-22T17:39:03Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20200930.tar.gz"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 35732820,
       "digest": "sha256:8d5156e1378cf82a6ad606cb6617aede981f50cf9b77414513cd237aa01e290d",
-      "download_count": 231,
+      "download_count": 273,
       "created_at": "2026-12-22T17:39:09Z",
       "updated_at": "2026-12-22T17:39:13Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20210902-zts.tar.gz"
@@ -3379,7 +3379,7 @@
       "state": "uploaded",
       "size": 35692860,
       "digest": "sha256:c8b224afeed81b9015869eb82e6874ad849d8bcc3f46c713e04ce7b46d29b547",
-      "download_count": 20330,
+      "download_count": 23537,
       "created_at": "2026-12-22T17:39:13Z",
       "updated_at": "2026-12-22T17:39:15Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20210902.tar.gz"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 35729470,
       "digest": "sha256:ebcf072e12a880a432af6892f2ce8281dcc362bc24b4a90d6d1ed19bd5148f81",
-      "download_count": 232,
+      "download_count": 274,
       "created_at": "2026-12-22T17:39:21Z",
       "updated_at": "2026-12-22T17:39:23Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20220829-zts.tar.gz"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 35687196,
       "digest": "sha256:3909dd588f2bc18e41041fa19920dc06191d3567eaa77d2a2845e487d1e9fc16",
-      "download_count": 1831,
+      "download_count": 2179,
       "created_at": "2026-12-22T17:39:24Z",
       "updated_at": "2026-12-22T17:39:26Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20220829.tar.gz"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 35727708,
       "digest": "sha256:cae9b00b70f144415566751202a37e8c3561950260f3b1dc654df82bfe77eb06",
-      "download_count": 245,
+      "download_count": 281,
       "created_at": "2026-12-22T17:39:52Z",
       "updated_at": "2026-12-22T17:40:07Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20230831-zts.tar.gz"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 35684833,
       "digest": "sha256:f26db919eb01b4a041613636f0af8d63f30392c20dbb4bbe8325fa342ae5456b",
-      "download_count": 1754,
+      "download_count": 2162,
       "created_at": "2026-12-22T17:40:07Z",
       "updated_at": "2026-12-22T17:40:10Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20230831.tar.gz"
@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 35780947,
       "digest": "sha256:aaa2d18f46da6355292cf16b0d1367be5a8d7e0911b33f11c273364d8ece8e3b",
-      "download_count": 328,
+      "download_count": 367,
       "created_at": "2026-12-22T17:40:15Z",
       "updated_at": "2026-12-22T17:40:17Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20240924-zts.tar.gz"
@@ -3703,7 +3703,7 @@
       "state": "uploaded",
       "size": 35740194,
       "digest": "sha256:e4011b02cb19f9273547a484c1ae28dd521e0c98a3b1cdbc3bdc2942505931da",
-      "download_count": 5245,
+      "download_count": 6470,
       "created_at": "2026-12-22T17:40:18Z",
       "updated_at": "2026-12-22T17:40:25Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20240924.tar.gz"
@@ -3775,7 +3775,7 @@
       "state": "uploaded",
       "size": 35772693,
       "digest": "sha256:a6e694fa09fd880ab1a43f488f685040694ebecb00b17071ca3a8cc6a18504dd",
-      "download_count": 284,
+      "download_count": 332,
       "created_at": "2026-12-22T17:40:32Z",
       "updated_at": "2026-12-22T17:40:59Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20250925-zts.tar.gz"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 35737364,
       "digest": "sha256:470fc6ff935fe0cce4fb438ab1cc5644a52aedcae8a746918d4e5ac8a8cccee6",
-      "download_count": 1984,
+      "download_count": 2399,
       "created_at": "2026-12-22T17:41:00Z",
       "updated_at": "2026-12-22T17:41:02Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20250925.tar.gz"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 35783851,
       "digest": "sha256:1f4b608ac25ba094a1539398a4d015dedbfe8b118cd2e2d8787f8657a22fda4b",
-      "download_count": 233,
+      "download_count": 262,
       "created_at": "2026-12-22T17:41:07Z",
       "updated_at": "2026-12-22T17:41:09Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20261112-zts.tar.gz"
@@ -3919,7 +3919,7 @@
       "state": "uploaded",
       "size": 35749487,
       "digest": "sha256:2d6733f051e92179731aaa20ef1954bcb2c2c5a65351fa7cefcc4f0d8b6a27a4",
-      "download_count": 149,
+      "download_count": 173,
       "created_at": "2026-12-22T17:41:10Z",
       "updated_at": "2026-12-22T17:41:12Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu-20261112.tar.gz"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 1900010973,
       "digest": "sha256:c30fa641adea668a0d4270e50117610ca283b3a4387b511548931ce3dcf55a34",
-      "download_count": 94,
+      "download_count": 116,
       "created_at": "2026-12-22T17:41:14Z",
       "updated_at": "2026-12-22T17:43:20Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-gnu.tar.gz"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 30850318,
       "digest": "sha256:68eef368f9436557a4dd40e293c6b36c8474832c53772ed7c573c889b8ca0f47",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:21Z",
       "updated_at": "2026-12-22T17:43:24Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20151012-zts.tar.gz"
@@ -4027,7 +4027,7 @@
       "state": "uploaded",
       "size": 30817736,
       "digest": "sha256:89654f64a8c28f2eed4a2d3bc5fc49cf928f508589eca2313ad4c4fbd2319188",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:24Z",
       "updated_at": "2026-12-22T17:43:26Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20151012.tar.gz"
@@ -4063,7 +4063,7 @@
       "state": "uploaded",
       "size": 35533794,
       "digest": "sha256:1adde5419e1b857a5f22f599a6a3b36b0d7e666f2d6c8006153765f97ab6d425",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:27Z",
       "updated_at": "2026-12-22T17:43:29Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20160303-zts.tar.gz"
@@ -4099,7 +4099,7 @@
       "state": "uploaded",
       "size": 35491674,
       "digest": "sha256:b5097bd2f4330ed2e5819fb960557f2801b92b7efce8aa9f10dfac7f28496a50",
-      "download_count": 139,
+      "download_count": 165,
       "created_at": "2026-12-22T17:43:30Z",
       "updated_at": "2026-12-22T17:43:32Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20160303.tar.gz"
@@ -4135,7 +4135,7 @@
       "state": "uploaded",
       "size": 35525066,
       "digest": "sha256:d7a74a640996291c0918c513a9ae27e5a924cad1fdfcbfb8db5d6e51b1d31569",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:33Z",
       "updated_at": "2026-12-22T17:43:35Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20170718-zts.tar.gz"
@@ -4171,7 +4171,7 @@
       "state": "uploaded",
       "size": 35485172,
       "digest": "sha256:4dd7c760444c8a43272574597699386a6be1bdb45a70b931a6c825d87a46f2a1",
-      "download_count": 139,
+      "download_count": 168,
       "created_at": "2026-12-22T17:43:35Z",
       "updated_at": "2026-12-22T17:43:39Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20170718.tar.gz"
@@ -4207,7 +4207,7 @@
       "state": "uploaded",
       "size": 35529172,
       "digest": "sha256:cdc1c5d360c745350636b6067510bbaca2e6ab47d3942267972501a7f158d499",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:39Z",
       "updated_at": "2026-12-22T17:43:43Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20180731-zts.tar.gz"
@@ -4243,7 +4243,7 @@
       "state": "uploaded",
       "size": 35493255,
       "digest": "sha256:06f19ed2d6f5bb16481abd80e66b85d5feb54ae3a78e00de666d5731c11323f5",
-      "download_count": 145,
+      "download_count": 176,
       "created_at": "2026-12-22T17:43:43Z",
       "updated_at": "2026-12-22T17:43:47Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20180731.tar.gz"
@@ -4279,7 +4279,7 @@
       "state": "uploaded",
       "size": 35535557,
       "digest": "sha256:152c87d3c12c43fed6cbe0a77455ee41f1dee0a044367ba5766c1f361da789ba",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:47Z",
       "updated_at": "2026-12-22T17:43:50Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20190902-zts.tar.gz"
@@ -4315,7 +4315,7 @@
       "state": "uploaded",
       "size": 35496937,
       "digest": "sha256:51a8c4f605792611b154af84ccb3ec30c75376112a1bc4f6655a92705c7ba149",
-      "download_count": 236,
+      "download_count": 298,
       "created_at": "2026-12-22T17:43:50Z",
       "updated_at": "2026-12-22T17:43:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20190902.tar.gz"
@@ -4351,7 +4351,7 @@
       "state": "uploaded",
       "size": 35578350,
       "digest": "sha256:54775357677f46bc6fcc2209d97eb70a051031823755d7e857abdd95849e631b",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:53Z",
       "updated_at": "2026-12-22T17:43:55Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20200930-zts.tar.gz"
@@ -4387,7 +4387,7 @@
       "state": "uploaded",
       "size": 35537251,
       "digest": "sha256:aecea09d6c10e676397b801d9b371099f58b3f7bc1fb52a0a9cbe2f105fca039",
-      "download_count": 166,
+      "download_count": 205,
       "created_at": "2026-12-22T17:43:55Z",
       "updated_at": "2026-12-22T17:43:58Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20200930.tar.gz"
@@ -4423,7 +4423,7 @@
       "state": "uploaded",
       "size": 35584471,
       "digest": "sha256:13c5dd7fa675ce929bc5f8cbc0dae3e14735210b353ef1701fe21a399b79769c",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:43:58Z",
       "updated_at": "2026-12-22T17:44:00Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20210902-zts.tar.gz"
@@ -4459,7 +4459,7 @@
       "state": "uploaded",
       "size": 35543826,
       "digest": "sha256:e681321956a221d123b4a3cb01956c135ae13828970665551c0d8e0b1ba1ba4d",
-      "download_count": 161,
+      "download_count": 195,
       "created_at": "2026-12-22T17:44:01Z",
       "updated_at": "2026-12-22T17:44:03Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20210902.tar.gz"
@@ -4495,7 +4495,7 @@
       "state": "uploaded",
       "size": 35579432,
       "digest": "sha256:6d9e8177b52a768c26bc1fae3a9361b6a530ce41776daa08cdfaee5cc29e0fc5",
-      "download_count": 143,
+      "download_count": 167,
       "created_at": "2026-12-22T17:44:03Z",
       "updated_at": "2026-12-22T17:44:06Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20220829-zts.tar.gz"
@@ -4531,7 +4531,7 @@
       "state": "uploaded",
       "size": 35538798,
       "digest": "sha256:bf907387e3974bb5141edec29d0bae50ce9cf136341dc346cf1734f8760d10d5",
-      "download_count": 425,
+      "download_count": 499,
       "created_at": "2026-12-22T17:44:06Z",
       "updated_at": "2026-12-22T17:44:10Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20220829.tar.gz"
@@ -4567,7 +4567,7 @@
       "state": "uploaded",
       "size": 35577885,
       "digest": "sha256:47dcc4d46aa7ed14b31b48600f7340190392e96f01eaf948c5e8a1ce210be3bb",
-      "download_count": 154,
+      "download_count": 178,
       "created_at": "2026-12-22T17:44:10Z",
       "updated_at": "2026-12-22T17:44:13Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20230831-zts.tar.gz"
@@ -4603,7 +4603,7 @@
       "state": "uploaded",
       "size": 35533835,
       "digest": "sha256:99b4704778b07b66c770ddd3bcd8705ad14328595f8e3efb8cf1ce2f1d9601ad",
-      "download_count": 1742,
+      "download_count": 2147,
       "created_at": "2026-12-22T17:44:13Z",
       "updated_at": "2026-12-22T17:44:16Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20230831.tar.gz"
@@ -4639,7 +4639,7 @@
       "state": "uploaded",
       "size": 35630170,
       "digest": "sha256:6c747927757d0430ed8c83ea4aec1edf3fbd78d2baafe7011f23bcae78125c45",
-      "download_count": 141,
+      "download_count": 165,
       "created_at": "2026-12-22T17:44:16Z",
       "updated_at": "2026-12-22T17:44:45Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20240924-zts.tar.gz"
@@ -4675,7 +4675,7 @@
       "state": "uploaded",
       "size": 35587407,
       "digest": "sha256:3747d17cb66fdce4d9b5ca602f1039874f4988944495671bdd2a77566758c244",
-      "download_count": 1006,
+      "download_count": 1267,
       "created_at": "2026-12-22T17:44:46Z",
       "updated_at": "2026-12-22T17:44:48Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20240924.tar.gz"
@@ -4711,7 +4711,7 @@
       "state": "uploaded",
       "size": 35623227,
       "digest": "sha256:0beed75324652acb914666dfa54b3a78902cbdf962840b45a0a853c5aa902bf2",
-      "download_count": 209,
+      "download_count": 243,
       "created_at": "2026-12-22T17:44:48Z",
       "updated_at": "2026-12-22T17:44:50Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20250925-zts.tar.gz"
@@ -4747,7 +4747,7 @@
       "state": "uploaded",
       "size": 35584943,
       "digest": "sha256:c11f6797547216e70c6164f258efbc175fe1a2cfbccf679afc8b85047e8e9318",
-      "download_count": 1502,
+      "download_count": 1810,
       "created_at": "2026-12-22T17:44:51Z",
       "updated_at": "2026-12-22T17:45:30Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20250925.tar.gz"
@@ -4783,7 +4783,7 @@
       "state": "uploaded",
       "size": 35626625,
       "digest": "sha256:f47debab9adf4ea2d4fbe4eb609cee5b68119a437bc959f37029b2cc372a1eb6",
-      "download_count": 308,
+      "download_count": 370,
       "created_at": "2026-12-22T17:45:31Z",
       "updated_at": "2026-12-22T17:45:34Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20261112-zts.tar.gz"
@@ -4819,7 +4819,7 @@
       "state": "uploaded",
       "size": 35591793,
       "digest": "sha256:432675dfe89dfc2d19f2fae09928d002299a26ff69b401c87e907c6dcbcbb791",
-      "download_count": 219,
+      "download_count": 244,
       "created_at": "2026-12-22T17:45:34Z",
       "updated_at": "2026-12-22T17:45:37Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl-20261112.tar.gz"
@@ -4855,7 +4855,7 @@
       "state": "uploaded",
       "size": 836435289,
       "digest": "sha256:f2908ac8e6c18a5c76aa370a931f0ae1ed9b9518376d15723d021780b86b9f1b",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-22T17:45:38Z",
       "updated_at": "2026-12-22T17:47:38Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-linux-musl.tar.gz"
@@ -4891,7 +4891,7 @@
       "state": "uploaded",
       "size": 9884334,
       "digest": "sha256:3ae1cf041702cd080f0ac000d0a33b7520795f3b75708acc64269a5ca42a91f9",
-      "download_count": 139,
+      "download_count": 163,
       "created_at": "2026-12-22T17:47:39Z",
       "updated_at": "2026-12-22T17:47:41Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20170718-zts.tar.gz"
@@ -4927,7 +4927,7 @@
       "state": "uploaded",
       "size": 9869940,
       "digest": "sha256:0e0ec3895f411387acc92150a60e334ed1fcffb3921925c5ce0db40cbd3b57e2",
-      "download_count": 139,
+      "download_count": 163,
       "created_at": "2026-12-22T17:47:41Z",
       "updated_at": "2026-12-22T17:47:42Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20170718.tar.gz"
@@ -4963,7 +4963,7 @@
       "state": "uploaded",
       "size": 9882490,
       "digest": "sha256:2b8fdc8b12d115b81774441dbf7a30b2c6c083ab4db232ade027dbc517ad41a5",
-      "download_count": 139,
+      "download_count": 163,
       "created_at": "2026-12-22T17:47:43Z",
       "updated_at": "2026-12-22T17:47:44Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20180731-zts.tar.gz"
@@ -4999,7 +4999,7 @@
       "state": "uploaded",
       "size": 9865806,
       "digest": "sha256:55f7baccaf154b375b6af4283c754ecd1e7df568043b2284900fe226870e7df1",
-      "download_count": 139,
+      "download_count": 163,
       "created_at": "2026-12-22T17:47:44Z",
       "updated_at": "2026-12-22T17:47:48Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20180731.tar.gz"
@@ -5035,7 +5035,7 @@
       "state": "uploaded",
       "size": 9882964,
       "digest": "sha256:05ffeb8942ca9cd661e861619a5326197cccc8244ae7ef6c822a7dd6ae14e711",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:47:49Z",
       "updated_at": "2026-12-22T17:47:50Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20190902-zts.tar.gz"
@@ -5071,7 +5071,7 @@
       "state": "uploaded",
       "size": 9867234,
       "digest": "sha256:9bed6fab9bef5bed3317e960b442489c309c30a15b81201cbabcc75bd7d02492",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:47:50Z",
       "updated_at": "2026-12-22T17:47:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20190902.tar.gz"
@@ -5107,7 +5107,7 @@
       "state": "uploaded",
       "size": 9885742,
       "digest": "sha256:9a301f919b3de7843ce9082bd7ec1e837294a2fa59cee91c0f01e225166db677",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:47:52Z",
       "updated_at": "2026-12-22T17:47:56Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20200930-zts.tar.gz"
@@ -5143,7 +5143,7 @@
       "state": "uploaded",
       "size": 9872050,
       "digest": "sha256:07960ad179b56c18d7d253eb36a0c84c908b7ceb48eaddd637088416d33920be",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:47:57Z",
       "updated_at": "2026-12-22T17:47:58Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20200930.tar.gz"
@@ -5179,7 +5179,7 @@
       "state": "uploaded",
       "size": 9874238,
       "digest": "sha256:536d8d0e0a21d432321b6ace26227bcbabe6a14cc0e826b8506a569b752fdcb4",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:47:58Z",
       "updated_at": "2026-12-22T17:48:00Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20210902-zts.tar.gz"
@@ -5215,7 +5215,7 @@
       "state": "uploaded",
       "size": 9860837,
       "digest": "sha256:b11d6f26f3efd07580fc7d15d2aba1962e13dfc269a12a0ea4c0748d4595a0bf",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:01Z",
       "updated_at": "2026-12-22T17:48:05Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20210902.tar.gz"
@@ -5251,7 +5251,7 @@
       "state": "uploaded",
       "size": 9872971,
       "digest": "sha256:ac8c79321df34b92c11150501f2c52860fb05dcbc07ca5c039812f8860bd1c81",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:05Z",
       "updated_at": "2026-12-22T17:48:07Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20220829-zts.tar.gz"
@@ -5287,7 +5287,7 @@
       "state": "uploaded",
       "size": 9861319,
       "digest": "sha256:18689fba6455531ead9c78874f81011ccd4b5ce5ffde45e214b66634ff9b8211",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:07Z",
       "updated_at": "2026-12-22T17:48:08Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20220829.tar.gz"
@@ -5323,7 +5323,7 @@
       "state": "uploaded",
       "size": 9872849,
       "digest": "sha256:8faa35233990f484dec0525ef69d4d5389e6fd5c593732ab2deaaf355b1dbebb",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:09Z",
       "updated_at": "2026-12-22T17:48:10Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20230831-zts.tar.gz"
@@ -5359,7 +5359,7 @@
       "state": "uploaded",
       "size": 9860821,
       "digest": "sha256:22f42b31307d6d70441b63387a0d48a29b42ff4cd2e2109a14cd67fbfa5ed44e",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:10Z",
       "updated_at": "2026-12-22T17:48:13Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20230831.tar.gz"
@@ -5395,7 +5395,7 @@
       "state": "uploaded",
       "size": 9928344,
       "digest": "sha256:e2bb050c3b24da37f6176a97d15fa5755129a14a4b9a20f6e98679180558da15",
-      "download_count": 139,
+      "download_count": 163,
       "created_at": "2026-12-22T17:48:14Z",
       "updated_at": "2026-12-22T17:48:17Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20240924-zts.tar.gz"
@@ -5431,7 +5431,7 @@
       "state": "uploaded",
       "size": 9911763,
       "digest": "sha256:e414182d64d1338e4451910f8dbbcdc5ad8cb886105d722b76b8f30dbaddc6a4",
-      "download_count": 138,
+      "download_count": 163,
       "created_at": "2026-12-22T17:48:18Z",
       "updated_at": "2026-12-22T17:48:22Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20240924.tar.gz"
@@ -5467,7 +5467,7 @@
       "state": "uploaded",
       "size": 9927428,
       "digest": "sha256:361577e478c6f28259f9e9de3c4fda1400c1ccea049645e34b53970b4ffe5125",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:22Z",
       "updated_at": "2026-12-22T17:48:23Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20250925-zts.tar.gz"
@@ -5503,7 +5503,7 @@
       "state": "uploaded",
       "size": 9911820,
       "digest": "sha256:c35f6c2b50a0fba152ff2894ece07521a44b160db5f5f2736b0e4bbac257947c",
-      "download_count": 139,
+      "download_count": 163,
       "created_at": "2026-12-22T17:48:24Z",
       "updated_at": "2026-12-22T17:48:25Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20250925.tar.gz"
@@ -5539,7 +5539,7 @@
       "state": "uploaded",
       "size": 9959099,
       "digest": "sha256:4bda22d0f1f0a6c01729c6e270f85604c1bf0010339d88f252a8199ae3151044",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:25Z",
       "updated_at": "2026-12-22T17:48:27Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20261112-zts.tar.gz"
@@ -5575,7 +5575,7 @@
       "state": "uploaded",
       "size": 9946148,
       "digest": "sha256:7f92034bbbc718ea3d9d839bff705f135e075444211f7317e472676d154ecba1",
-      "download_count": 138,
+      "download_count": 162,
       "created_at": "2026-12-22T17:48:27Z",
       "updated_at": "2026-12-22T17:48:31Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-php/releases/download/2.1.3/dd-library-php-2.1.3-x86_64-windows-20261112.tar.gz"
