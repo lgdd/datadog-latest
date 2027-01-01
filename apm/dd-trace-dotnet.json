@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 21931377,
       "digest": "sha256:3249e5ecc9bc772bd82dc7880146d1f3591232cb41c96160836df14d74a62abe",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:53Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm-3.61.1-1.aarch64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 22949264,
       "digest": "sha256:c6f7e51dfe6c6737931263a1bc9d29c74df55a4e789c2eed4efbc1bf6637e8e2",
-      "download_count": 115,
+      "download_count": 116,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm-3.61.1-1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 20201840,
       "digest": "sha256:74edcbd9e958e469c0d19697b563e61dc05b1218ded353b0444c809522bf0203",
-      "download_count": 1662,
+      "download_count": 1787,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm-3.61.1-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 29913088,
       "digest": "sha256:5a88a90718996711d26e20ce934d43eea665a6d68cd19437b5b4dfcb8e850547",
-      "download_count": 850,
+      "download_count": 936,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:53Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm-3.61.1-x64.msi"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 28776254,
       "digest": "sha256:9506ae29aa2772ea43406490e085bb46fe361f67fdf3c760b31a584538f467f6",
-      "download_count": 223,
+      "download_count": 244,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm-3.61.1.arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 30549191,
       "digest": "sha256:6b63f76943af2e9a76a5404670c3984587363e3e5a8ae653d1c1d6bedee0e0f1",
-      "download_count": 3132,
+      "download_count": 3390,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:53Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm-3.61.1.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 22507168,
       "digest": "sha256:c9ee3f9e5f93df0995e383c6488f1b08271f9a1e0be95e034fb9bb1adea20a7a",
-      "download_count": 14903,
+      "download_count": 16519,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:58Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm_3.61.1_amd64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 21580136,
       "digest": "sha256:5fbf17d643cedc47648f3ec916aff6e202979efc0b5c2a1c785c8276c4de11dc",
-      "download_count": 984,
+      "download_count": 1806,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:52Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/datadog-dotnet-apm_3.61.1_arm64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 60215969,
       "digest": "sha256:70d8214198e1768daa5d5065bf207947349d53848678c5371317c6e45e3a3be8",
-      "download_count": 27,
+      "download_count": 31,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:53Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/dd-trace-win-x64.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 4565,
       "digest": "sha256:f27928a8368559919b24da474956b17e474c12f186dd8b2491dd63b9391f357e",
-      "download_count": 164,
+      "download_count": 173,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:50Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/sha512.txt"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 36045237,
       "digest": "sha256:c192915935fb134c450f5cf1e027123ba0e12371c8aa01eceb86b2ffb45bb80c",
-      "download_count": 38,
+      "download_count": 42,
       "created_at": "2026-12-22T14:38:50Z",
       "updated_at": "2026-12-22T14:38:53Z",
       "browser_download_url": "https://github.com/DataDog/dd-trace-dotnet/releases/download/v3.61.1/windows-tracer-home.zip"
